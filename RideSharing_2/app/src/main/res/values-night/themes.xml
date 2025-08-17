@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.RideSharing" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- Example: override primary color -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+
+        <!-- Apply the popup menu style with dark text -->
+        <item name="popupMenuStyle">@style/PopupMenuOverlay</item>
+    </style>
+
+    <!-- Popup menu style with dark text color -->
+    <style name="PopupMenuOverlay" parent="Widget.Material3.PopupMenu">
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+</resources>

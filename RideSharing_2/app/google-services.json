@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "571199851054",
+    "project_id": "ride-sharing-abb25",
+    "storage_bucket": "ride-sharing-abb25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:571199851054:android:33b94ef27e367a1c3e6dbf",
+        "android_client_info": {
+          "package_name": "com.example.ridesharing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAm9PPoNZ3_KeetL2afWc1Pgz8NgYdhYqQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

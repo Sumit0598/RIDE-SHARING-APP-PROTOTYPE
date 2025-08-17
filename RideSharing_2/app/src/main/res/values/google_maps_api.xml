@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Google Maps API key for this project -->
+    <string name="google_maps_key">AIzaSyA6Am-L6ZaOiZpNOuMZ9WRC5GcgD41WRpE</string>
+</resources>
