@@ -112,4 +112,12 @@ Benefits :
 
 # OUTPUT
 
+![Image](https://github.com/user-attachments/assets/e1b27f93-cbcc-41d5-817c-748931050094)
+
+
+![Image](https://github.com/user-attachments/assets/4cd7cce2-26a4-49b4-994a-029bce415879)
+
+
+![Image](https://github.com/user-attachments/assets/5f856920-9eb6-43a9-a43e-f5ed2cdc827b)
+
 
